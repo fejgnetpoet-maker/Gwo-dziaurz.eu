@@ -1,0 +1,64 @@
+body{
+    background-color: rgb(25, 25, 27);
+    color: #F2C100;
+}
+a {
+    text-decoration: none;
+    color: #F2C100;
+}
+nav {
+    display: flex;
+    gap: 60px;
+    justify-content: end;
+    margin-right: 40px;
+}
+
+hr {
+    color: #424250;
+}
+header {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 40px;
+}
+
+article {
+    text-align: left;
+    margin-bottom: 60px;
+    margin-top: 60px;
+    display: grid;
+    place-items: center;
+}
+
+.artykuł {
+    display: flex;                 /* flexbox */
+    align-items: center;           /* wyśrodkowanie w pionie */
+    border: 2px solid #98989A;
+    border-radius: 20px;
+    height: 100px;
+    width: 600px;
+    padding: 0 20px;              /* trochę przestrzeni od krawędzi */
+    gap: 15px;                     /* odstęp między logo a tekstem */
+}
+
+img {
+    height: 60px;                  /* dopasowanie wielkości logo */
+    width: auto;
+}
+p{
+    color: white;
+}
+.kontakt {
+    text-align: left;
+    margin-bottom: 60px;
+    margin-top: 60px;
+    display: grid;
+    place-items: center;
+}
+
+.stopka {
+    font-size: 10px;
+    text-align: center;
+}
